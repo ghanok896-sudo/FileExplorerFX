@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane
+
+xmlns="http://javafx.com/javafx"
+xmlns:fx="http://javafx.com/fxml"
+fx:controller="com.fileexplorer.controller.FileExplorerController">
+
+
+<left>
+
+<TreeView fx:id="treeView"
+prefWidth="250"/>
+
+</left>
+
+
+
+<center>
+
+
+<VBox spacing="10">
+
+
+<HBox spacing="10">
+
+
+<TextField fx:id="searchBox"
+promptText="Search files..."/>
+
+
+<Button text="Search"
+onAction="#searchFiles"/>
+
+
+</HBox>
+
+
+
+
+<HBox spacing="10">
+
+
+<Button text="Create File"
+onAction="#createFile"/>
+
+
+<Button text="Create Folder"
+onAction="#createFolder"/>
+
+
+<Button text="Delete"
+onAction="#delete"/>
+
+
+<Button text="Rename"
+onAction="#rename"/>
+
+
+<Button text="Copy"
+onAction="#copy"/>
+
+<Button text="Cut"
+onAction="#cut"/>
+
+<Button text="Paste"
+onAction="#paste"/>
+
+<Button text="Back"
+        onAction="#goBack"/>
+
+<!--<Button text="Move"
+onAction="#move"/>
+-->
+
+
+</HBox>
+
+
+
+
+<TableView fx:id="tableView">
+
+
+<columns>
+
+
+<TableColumn fx:id="nameColumn"
+text="Name"/>
+
+
+<TableColumn fx:id="sizeColumn"
+text="Size"/>
+
+
+<TableColumn fx:id="typeColumn"
+text="Type"/>
+
+
+<TableColumn fx:id="dateColumn"
+text="Modified"/>
+
+
+</columns>
+
+
+</TableView>
+
+
+</VBox>
+
+
+</center>
+
+
+
+<bottom>
+
+
+<Label fx:id="statusLabel"
+text="Ready"/>
+
+
+</bottom>
+
+
+</BorderPane>
